@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roulette</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>Welcome to game</h1>
+
+    <div id="players">
+        <label>Players:</label>
+        <div class="list"></div>
+
+    </div>
+
+    <menu id="setup-game">
+        <div>Input player name or skip</div>
+        <input class="playername" placeholder="John Doe" name="name" autocomplete="name">
+
+        <button class="add">Add</button>
+        <button class="start">Start</button>
+
+    </menu>
+
+    <menu id="game" hidden>
+        <div class="current-player">...</div>
+        <div class="actions-menu"></div>
+ 
+    </menu>
+
+    <script src="sounds.js"></script>
+    <script src="game.js"></script>
+    <script src="app.js"></script>
+
+</body>
+
+</html>

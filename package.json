@@ -1,0 +1,35 @@
+{
+    "name": "pkg-example-roulette",
+    "version": "1.0.0",
+    "description": "",
+    "license": "ISC",
+    "author": "",
+    "type": "commonjs",
+    "main": "index.js",
+    "bin": {
+        "roulette-server": "src/index.js",
+        "launcher": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1",
+        "make-dist": "pkg ."
+    },
+    "devDependencies": {
+        "@yao-pkg/pkg": "^6.13.1"
+    },
+    "dependencies": {
+        "express": "^5.2.1"
+    },
+    "pkg": {
+        "targets": [
+            "node24-win-x64"
+        ],
+        "outputPath": "dist",
+        "scripts": [
+            "src/**/*"
+        ],
+        "assets": [
+            "public/**/*"
+        ]
+    }
+}
